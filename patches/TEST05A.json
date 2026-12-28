@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "version": "TEST05A",
+  "source_archive": "Sonix_2.0_TEST05A_CH1_NoteOff.zip",
+  "bank": "none",
+  "files": {
+    "Miscellaneous/Sonix.code": {
+      "base_size": 34664,
+      "base_sha256": "94b7971c06727166151aad864d403a10e780fcc0a95e1ccf10fda572b59a951f",
+      "target_size": 34664,
+      "target_sha256": "50bc186a62261603c9ed168875445972d8056d8ec387f24887706bbd67b0b6ef",
+      "writes": [
+        [
+          32750,
+          "7e07b029000266"
+        ],
+        [
+          32758,
+          "611e"
+        ],
+        [
+          32767,
+          "f2"
+        ],
+        [
+          32769,
+          "0e"
+        ],
+        [
+          32782,
+          "61064cdf03814e7542114229"
+        ],
+        [
+          32795,
+          "020c290001"
+        ],
+        [
+          32801,
+          "01660412bc0002"
+        ]
+      ]
+    },
+    "Miscellaneous/Keyboard": {
+      "base_size": 1532,
+      "base_sha256": "a937c76a985adedc52c95f959cd5dae041bc409afe5eb3427c78a0075734cf79",
+      "target_size": 1532,
+      "target_sha256": "77a334dd1c0e1bcd9455046d933b788ac7bae4d06c4acb7a06a8b81d2c626175",
+      "writes": [
+        [
+          1206,
+          "18"
+        ],
+        [
+          1208,
+          "0204000f67"
+        ],
+        [
+          1214,
+          "74ff"
+        ]
+      ]
+    },
+    "Miscellaneous/MIDI.kybd": {
+      "base_size": 1532,
+      "base_sha256": "a937c76a985adedc52c95f959cd5dae041bc409afe5eb3427c78a0075734cf79",
+      "target_size": 1532,
+      "target_sha256": "77a334dd1c0e1bcd9455046d933b788ac7bae4d06c4acb7a06a8b81d2c626175",
+      "writes": [
+        [
+          1206,
+          "18"
+        ],
+        [
+          1208,
+          "0204000f67"
+        ],
+        [
+          1214,
+          "74ff"
+        ]
+      ]
+    }
+  }
+}

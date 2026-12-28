@@ -1,0 +1,11 @@
+# Local original software and complete build results. Own banks/ are tracked.
+*.adf
+*.lha
+*.zip
+!banks/Sonix_Synth_Bank01_120.zip
+!banks/Sonix_Bank01_V2_Modulation_120.zip
+/local/
+/original/
+/build/
+__pycache__/
+*.pyc

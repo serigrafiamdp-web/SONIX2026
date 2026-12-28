@@ -1,0 +1,3 @@
+SONIX TEST11B - ARP settings in-place redraw (experimental)
+Base: TEST11A validated by user.
+ARP settings modal now stays open on selection; only the selected control group (status and buttons) is redrawn. Close still uses original window close/restore path. Existing main event loop and MIDI poll used as before. All rates, divisions, sync and transport logic unchanged. Clock table confirmed: 24,12,6,3,8,4 pulses for 1/4,1/8,1/16,1/32,1/8T,1/16T. Pending boundaries can coalesce within one engine tick. No faster divisions introduced in this test. Test UI, MIDI playback, ARP, close/reopen and selector. Static verification only; not run in WinUAE or real hardware. Keep TEST11A backup.

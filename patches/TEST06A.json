@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "version": "TEST06A",
+  "source_archive": "Sonix_2.0_TEST06A_CH1_Retrigger.zip",
+  "bank": "none",
+  "files": {
+    "Miscellaneous/Sonix.code": {
+      "base_size": 34664,
+      "base_sha256": "94b7971c06727166151aad864d403a10e780fcc0a95e1ccf10fda572b59a951f",
+      "target_size": 34664,
+      "target_sha256": "eb16aa05431d031b9f5e5a009cbc15d6de31f1ac17c69238888c920086132f9b",
+      "writes": [
+        [
+          32574,
+          "0c"
+        ],
+        [
+          32576,
+          "0002300067264a313000660cb0313002671ab83130016714534766d44a046b08"
+        ],
+        [
+          32609,
+          "000074780260c2780060be4a68021a670a3602e5434ab0300866dc2f001002610000a8201f3142021e600c4e714e714e71"
+        ]
+      ]
+    },
+    "Miscellaneous/Keyboard": {
+      "base_size": 1532,
+      "base_sha256": "a937c76a985adedc52c95f959cd5dae041bc409afe5eb3427c78a0075734cf79",
+      "target_size": 1532,
+      "target_sha256": "77a334dd1c0e1bcd9455046d933b788ac7bae4d06c4acb7a06a8b81d2c626175",
+      "writes": [
+        [
+          1206,
+          "18"
+        ],
+        [
+          1208,
+          "0204000f67"
+        ],
+        [
+          1214,
+          "74ff"
+        ]
+      ]
+    },
+    "Miscellaneous/MIDI.kybd": {
+      "base_size": 1532,
+      "base_sha256": "a937c76a985adedc52c95f959cd5dae041bc409afe5eb3427c78a0075734cf79",
+      "target_size": 1532,
+      "target_sha256": "77a334dd1c0e1bcd9455046d933b788ac7bae4d06c4acb7a06a8b81d2c626175",
+      "writes": [
+        [
+          1206,
+          "18"
+        ],
+        [
+          1208,
+          "0204000f67"
+        ],
+        [
+          1214,
+          "74ff"
+        ]
+      ]
+    }
+  }
+}

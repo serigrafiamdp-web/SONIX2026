@@ -1,0 +1,121 @@
+number,category,filename,oscillator,design,volume,amp_EG,amp_LFO,portamento,pitch_LFO,filter_freq,filter_EG,filter_LFO,LFO_wave,LFO_speed,LFO_sync,LFO_sync_raw,LFO_delay,phase_speed,phase_depth,harm_editor_amount,level1,level2,level3,level4,rate1,rate2,rate3,rate4
+1,Bass,001 Acid Saw.instr,saw:0.86,Acid bass with moving cutoff and short glide,210,1,0,34,0,84,103,98,tri,112,On (restart),65535,0,0,0,110,255,153,90,0,255,194,165,240
+2,Bass,002 Sub Triangle.instr,tri:0.92,Stable sub with slight breathing,210,1,18,0,0,222,8,16,sin,48,Off (free),0,0,0,0,55,255,230,215,0,250,175,180,225
+3,Bass,003 Rubber Pulse.instr,pulse:0.30,Rubbery pulse with glide and asymmetric filter wobble,210,1,16,72,15,95,76,128,asym,126,On (restart),65535,0,0,0,100,255,190,112,0,248,170,145,225
+4,Bass,004 Mini Round.instr,"mix:1,0.40,0.15,0.06",Round analog bass with delayed vibrato,210,1,0,45,28,140,76,52,sin,68,On (restart),65535,28,20,35,90,255,205,190,0,255,180,160,210
+5,Bass,005 Solid Square.instr,pulse:0.50,Square bass with gated timbre accents,210,1,48,0,0,150,32,112,square,104,On (restart),65535,0,0,0,110,255,220,200,0,255,200,180,235
+6,Bass,006 Digital Thud.instr,"mix:1,0.66,0.35,0.12",Percussive pitch drop and filter attack,210,1,0,0,104,125,98,64,fall,238,Once,1,0,0,0,105,255,100,0,0,255,219,180,250
+7,Bass,007 Velvet Low.instr,"mix:1,0.10,0.06",Soft low bass with slow breathing,210,1,28,18,12,174,42,54,sin,39,Off (free),0,0,15,22,62,255,210,185,0,245,160,120,200
+8,Bass,008 Electro Snap.instr,pulse:0.19,Short pitch and cutoff accent,210,1,0,0,48,112,98,76,snap,225,Once,1,0,0,0,132,255,127,62,0,255,228,186,245
+9,Bass,009 FM Style Bass.instr,"fm:1,2.0",FM-like bass with transient pitch motion,210,1,26,12,54,202,24,48,fall,188,Once,1,0,0,0,128,255,120,75,0,255,195,160,220
+10,Bass,010 Reed Bottom.instr,"mix:1,0.08,0.55,0.03,0.22",Reedy bass with delayed vibrato and color,210,1,22,30,48,151,40,80,tri,94,On (restart),65535,20,24,42,105,255,185,170,0,250,180,165,215
+11,Lead,011 Pro Saw.instr,saw:1.0,Classic saw solo with expressive glide and delayed vibrato,210,1,10,48,72,194,30,48,sin,126,On (restart),65535,58,0,0,110,255,238,220,0,250,190,155,210
+12,Lead,012 Arcade Pulse.instr,pulse:0.25,Fast arcade vibrato,210,1,20,0,100,214,12,52,tri,175,On (restart),65535,18,0,0,100,255,235,215,0,255,215,180,225
+13,Lead,013 Soft Sine.instr,sin,Sine solo with smooth portamento,210,1,18,86,58,244,0,0,sin,90,On (restart),65535,74,0,0,50,235,225,214,0,213,160,135,170
+14,Lead,014 Laser Reed.instr,"mix:1,0.25,0.8,0.09,0.4",Laser attack bends into stable lead,210,1,0,0,112,175,38,86,fall,170,Once,1,0,36,60,120,255,200,158,0,255,181,140,223
+15,Lead,015 Narrow Razor.instr,pulse:0.12,Narrow pulse with asymmetric vibrato and filter motion,210,1,30,60,88,158,35,100,asym,156,On (restart),65535,26,0,0,120,255,220,200,0,255,200,170,220
+16,Lead,016 Digi Sync.instr,sync:3.4,Sync-like lead with phase animation,210,1,10,34,42,193,24,62,tri,100,On (restart),65535,0,70,98,155,255,190,165,0,255,200,170,210
+17,Lead,017 Wide Saw Solo.instr,"mix:1,0.7,0.52,0.4,0.29,0.22",Wide drifting saw solo,210,1,30,28,45,185,28,68,sin,84,Off (free),0,0,42,76,100,245,225,210,0,210,145,130,165
+18,Lead,018 Chiptune Hero.instr,pulse:0.40,Stepped digital vibrato for chip lead,210,1,16,0,120,225,8,30,steps,185,On (restart),65535,0,0,0,110,255,210,205,0,255,210,185,232
+19,Lead,019 Hollow Solo.instr,"mix:1,0,0.52,0,0.18,0,0.12",Hollow solo with delayed breath and glide,210,1,22,42,63,196,24,55,sin,115,On (restart),65535,42,22,32,95,255,215,200,0,250,175,160,200
+20,Lead,020 Glass Solo.instr,"fm:2,1.1",Glassy solo with compound vibrato,210,1,24,16,60,213,16,42,dual,88,On (restart),65535,36,28,44,130,255,220,195,0,250,185,165,195
+21,Pad,021 Juno Mist.instr,saw:0.50,Slow moving analog mist with phase chorus character,195,1,65,0,28,139,52,112,sin,37,Off (free),0,0,40,86,95,230,247,214,0,67,83,104,62
+22,Pad,022 Soft Horizon.instr,tri:0.75,Soft horizon with long slow swell,195,1,48,0,16,181,30,74,tri,24,Off (free),0,0,22,55,55,176,240,208,0,38,66,98,48
+23,Pad,023 Glass Cloud.instr,"fm:2,0.65",Glass pad with uneven cyclic shimmer,195,1,78,0,32,177,25,102,dual,51,Off (free),0,0,32,74,110,205,244,176,0,65,88,110,70
+24,Pad,024 Analog Drift.instr,"mix:1,0.5,0.30,0.18,0.09",Irregular analog-like drift,195,1,40,0,45,131,62,110,drift,30,Off (free),0,0,21,62,90,240,210,195,0,57,83,112,59
+25,Pad,025 Night Choir.instr,"form:3,5,0.65",Choir motion and slow vowel-like filter movement,195,1,58,0,42,163,36,96,sin,56,Off (free),0,0,28,48,130,210,246,200,0,66,94,110,68
+26,Pad,026 Ice Planet.instr,"mix:1,0.08,0.2,0.05,0.36,0.12,0.2",Slow stepped icy spectral changes,195,1,70,0,24,193,12,86,steps,19,Off (free),0,0,18,93,155,155,250,185,0,38,74,96,52
+27,Pad,027 Tape Warmth.instr,"mix:1,0.28,0.08",Tape-like wow and flutter contour,195,1,35,0,38,148,40,78,dual,43,Off (free),0,0,19,44,75,245,227,200,0,85,110,105,75
+28,Pad,028 Dark Orbit.instr,pulse:0.34,Deep dark orbital sweep,195,1,72,0,18,95,70,142,asym,26,Off (free),0,0,31,64,95,180,240,162,0,50,77,105,50
+29,Pad,029 Silk Sweep.instr,saw:0.70,Strong smooth filter sweep,195,1,56,0,12,112,64,142,tri,47,Off (free),0,0,48,74,108,220,252,170,0,75,98,100,67
+30,Pad,030 Air Organ.instr,"mix:1,0.32,0.35,0,0.12",Airy organ pad with mild tremolo,195,1,40,0,24,191,20,66,sin,67,Off (free),0,0,35,40,85,235,245,214,0,92,115,120,80
+31,Keys,031 Reed Piano.instr,"mix:1,0.16,0.34,0.05,0.12",Reed piano with restrained electric tremolo,210,1,46,0,0,193,38,42,sin,96,Off (free),0,0,0,0,85,255,165,54,0,255,151,110,186
+32,Keys,032 Tine Electric.instr,"fm:2,1.4",Deep classic tine tremolo,192,1,126,0,0,215,18,30,sin,143,Off (free),0,0,0,0,125,255,155,45,0,255,132,90,165
+33,Keys,033 Mellow EP.instr,"mix:1,0.25,0.12,0.05",Mellow electric piano with slow tremolo,210,1,74,0,0,177,40,44,tri,71,Off (free),0,0,0,0,90,255,145,75,0,255,130,95,155
+34,Keys,034 Clav Snap.instr,pulse:0.28,Clavinet with short filter articulation,210,1,12,0,0,110,111,54,snap,198,Once,1,0,0,0,130,255,120,20,0,255,220,145,235
+35,Keys,035 Toy Piano.instr,"mix:1,0.10,0.22,0.15,0.30,0.05,0.14",Toy piano with tiny pitch flutter,210,1,16,0,22,210,19,38,sin,115,On (restart),65535,16,0,0,95,255,124,28,0,255,176,116,188
+36,Keys,036 Digital Keys.instr,"fm:3,1.6",Digital keys with short pitch transient,210,1,0,0,36,212,26,20,fall,200,Once,1,0,0,0,145,255,185,62,0,255,164,100,174
+37,Keys,037 Harpsi Edge.instr,saw:0.94,Dry bright harpsichord with envelope filter,210,1,0,0,0,175,76,0,none,110,On (restart),65535,0,0,0,105,255,105,15,0,255,200,140,232
+38,Keys,038 Dyno Bell EP.instr,"mix:1,0.05,0.12,0,0.36,0.03,0.25",Bell electric piano with fast tremolo,204,1,102,0,0,213,18,40,sin,160,Off (free),0,0,0,0,140,255,144,38,0,255,129,86,153
+39,Keys,039 Wood Keys.instr,tri:0.90,Wooden keys with short attack bend,210,1,0,0,30,169,60,35,snap,215,Once,1,0,0,0,80,255,98,10,0,255,192,135,213
+40,Keys,040 Funky Keys.instr,"mix:1,0.5,0.08,0.35,0.22",Funky keys with animated wah-like cutoff,210,1,45,0,0,121,83,90,asym,120,On (restart),65535,0,0,0,120,255,150,55,0,255,186,130,220
+41,Organ,041 Drawbar Jazz.instr,"mix:1,0.72,0.42,0.28,0.10,0.12",Slow rotary-style drawbar modulation,195,1,105,0,36,199,10,56,sin,82,Off (free),0,0,34,58,120,255,245,240,0,255,220,200,245
+42,Organ,042 Tonewheel Full.instr,"mix:1,0.9,0.65,0.40,0.25,0.2,0.1,0.35",Fast rotary-style full organ,188,1,135,0,48,192,8,82,dual,168,Off (free),0,0,60,82,145,255,250,245,0,255,220,200,240
+43,Organ,043 Chapel Pipes.instr,"mix:1,0.18,0.20,0.06,0.06",Pipe organ with subtle breath,195,1,24,0,8,211,10,34,sin,32,Off (free),0,0,0,0,85,210,249,234,0,152,130,135,110
+44,Organ,044 Combo Vox.instr,pulse:0.42,Combo organ with pronounced vibrato,195,1,70,0,45,184,18,76,tri,149,Off (free),0,0,0,0,115,255,245,235,0,255,220,200,240
+45,Organ,045 Farisa Style.instr,"mix:1,0.45,0.8,0.18,0.46,0.14",Fast Farfisa-like vibrato,195,1,45,0,70,215,6,50,sin,193,Off (free),0,0,0,0,135,255,245,235,0,255,220,200,230
+46,Organ,046 Reed Chapel.instr,"mix:1,0.05,0.62,0.02,0.27",Reed stops with irregular swell,195,1,48,0,18,164,24,66,asym,61,Off (free),0,0,0,0,100,255,245,230,0,195,170,150,140
+47,Organ,047 Flute Stops.instr,"mix:1,0.16,0.04",Flute stop with mild vibrato,195,1,36,0,32,221,0,24,sin,102,Off (free),0,0,0,0,65,255,245,235,0,220,180,160,185
+48,Organ,048 Perc Drawbar.instr,"mix:1,0.60,0.85,0.18",Percussive drawbar accent,195,1,78,0,0,176,42,62,snap,214,Once,1,0,0,0,155,255,180,163,0,255,220,190,242
+49,Organ,049 Rotary Slow.instr,"mix:1,0.72,0.30,0.24,0.08",Slow rotary tremolo and phase,186,1,140,0,45,184,15,76,sin,45,Off (free),0,0,24,72,110,255,240,230,0,245,185,170,210
+50,Organ,050 Digital Chapel.instr,"fm:2,0.9",Digital chapel with complex shimmer,195,1,62,0,28,204,12,58,dual,108,Off (free),0,0,38,55,150,255,245,235,0,220,180,155,120
+51,Strings,051 Solina Style.instr,saw:0.75,String ensemble phase motion,195,1,50,0,38,156,40,94,sin,75,Off (free),0,0,45,92,105,230,250,214,0,100,108,120,78
+52,Strings,052 Warm Ensemble.instr,"mix:1,0.55,0.32,0.2,0.12",Warm ensemble with compound modulation,195,1,42,0,35,165,37,82,dual,61,Off (free),0,0,30,75,100,230,247,210,0,87,94,115,76
+53,Strings,053 Viola Bow.instr,"mix:1,0.42,0.26,0.17,0.1,0.05",Viola with delayed bow vibrato,195,1,20,0,75,184,29,52,sin,109,On (restart),65535,72,0,0,88,218,250,215,0,140,125,130,100
+54,Strings,054 Cello Bow.instr,"mix:1,0.36,0.15,0.1,0.04",Cello with slow expressive vibrato,195,1,26,15,65,142,51,75,sin,84,On (restart),65535,82,0,0,82,212,247,218,0,109,118,125,92
+55,Strings,055 Digital Strings.instr,"fm:1,0.65",Digital strings with phase shimmer,195,1,47,0,46,187,23,65,tri,97,Off (free),0,0,32,69,125,255,230,200,0,100,100,105,80
+56,Strings,056 Slow Cinema.instr,saw:0.57,Slow cinematic strings with drift,195,1,73,0,24,125,63,110,drift,28,Off (free),0,0,21,90,95,175,248,210,0,46,76,96,52
+57,Strings,057 High Bow.instr,saw:0.95,High bowed string with late vibrato,195,1,18,0,80,196,25,55,sin,135,On (restart),65535,49,0,0,112,255,230,205,0,145,125,125,105
+58,Strings,058 Pulse Ensemble.instr,pulse:0.37,Pulse ensemble with asymmetric modulation,195,1,52,0,30,135,48,115,asym,71,Off (free),0,0,41,85,105,220,250,203,0,85,100,120,80
+59,Strings,059 Mellow Tape.instr,"mix:1,0.35,0.18,0.07",Mellow tape strings with wow,195,1,36,0,55,163,30,88,dual,39,Off (free),0,0,18,55,80,255,230,205,0,92,100,110,75
+60,Strings,060 Chamber Soft.instr,tri:0.60,Chamber strings with restrained vibrato,195,1,30,0,48,204,22,45,sin,91,On (restart),65535,60,0,0,70,240,248,211,0,142,112,120,105
+61,Brass,061 Prophet Brass.instr,saw:0.90,Brass swell driven by filter envelope,195,1,18,0,40,99,119,62,sin,103,On (restart),65535,45,0,0,110,255,215,170,0,157,155,140,170
+62,Brass,062 Analog Horn.instr,"mix:1,0.64,0.35,0.20",Round analog horn with slow motion,195,1,20,0,30,130,95,58,tri,75,On (restart),65535,32,22,38,100,210,250,185,0,125,137,130,150
+63,Brass,063 Sharp Trumpet.instr,saw:1.0,Bright trumpet with delayed vibrato,195,1,30,0,85,146,70,70,sin,150,On (restart),65535,65,0,0,125,255,220,195,0,220,170,150,180
+64,Brass,064 Soft French.instr,"mix:1,0.30,0.12,0.06",Soft horn with gentle breath,195,1,40,0,34,153,60,64,sin,57,On (restart),65535,56,0,0,75,210,250,190,0,117,136,128,140
+65,Brass,065 Synth Stab.instr,pulse:0.44,Short synth brass stab with bright attack,195,1,40,0,20,89,123,75,snap,226,Once,1,0,0,0,135,255,130,35,0,255,202,155,234
+66,Brass,066 Low Trombone.instr,"mix:1,0.56,0.27,0.13,0.08",Trombone-like pitch scoop and glide,195,1,0,42,76,132,84,54,rise,147,Once,1,0,0,0,95,214,250,192,0,147,144,135,163
+67,Brass,067 Power Poly.instr,saw:0.78,Power poly brass with broad phase movement,195,1,35,0,24,123,85,78,dual,108,Off (free),0,0,31,60,110,255,195,160,0,230,165,140,190
+68,Brass,068 Reed Section.instr,"mix:1,0.30,0.70,0.13,0.3",Reed section vibrato and filter motion,195,1,32,0,60,157,54,70,tri,124,On (restart),65535,47,0,0,120,255,220,200,0,180,150,140,160
+69,Brass,069 Digital Horn.instr,"fm:1,1.25",Digital horn with transient bend,195,1,16,0,64,183,40,56,fall,166,Once,1,0,28,50,150,255,200,165,0,190,150,135,165
+70,Brass,070 Muted Brass.instr,pulse:0.29,Muted brass with moving cutoff,195,1,27,0,50,78,104,98,asym,93,On (restart),65535,18,0,0,95,255,182,125,0,208,167,149,190
+71,Pluck,071 SID Pluck.instr,pulse:0.26,SID-like pluck with pitch click,210,1,0,0,44,137,88,60,snap,215,Once,1,0,0,0,105,255,95,0,0,255,220,170,245
+72,Pluck,072 Nylon Pick.instr,"mix:1,0.25,0.24,0.1,0.05",Nylon pluck with subtle vibrato,210,1,10,0,18,180,48,40,sin,93,On (restart),65535,36,0,0,80,255,95,22,0,255,170,120,200
+73,Pluck,073 Bright Pizz.instr,saw:0.72,Pizzicato with brightness and attack bend,210,1,0,0,22,163,65,42,fall,223,Once,1,0,0,0,110,255,80,20,0,255,195,135,225
+74,Pluck,074 Koto Wire.instr,"mix:1,0.45,0.28,0.2,0.36,0.14",Koto-like rising pitch articulation,210,1,0,0,110,209,21,30,rise,190,Once,1,0,0,0,145,255,110,15,0,255,183,123,205
+75,Pluck,075 Steel Pick.instr,pulse:0.16,Steel string with sharp attack bend,210,1,0,0,62,196,37,32,snap,240,Once,1,0,0,0,140,255,95,12,0,255,210,150,222
+76,Pluck,076 Soft Harp.instr,tri:0.95,Soft harp with gentle motion,210,1,30,0,10,200,25,40,sin,55,Off (free),0,0,0,0,65,255,130,12,0,255,138,92,145
+77,Pluck,077 Rubber Mallet.instr,"fm:1,0.75",Rubber mallet pitch decay,210,1,0,0,84,142,82,46,fall,210,Once,1,0,0,0,110,255,65,0,0,255,222,174,243
+78,Pluck,078 FM Marimba.instr,"fm:3,1.0",FM-like marimba with slight strike transient,210,1,0,0,22,220,18,20,snap,226,Once,1,0,0,0,130,255,83,0,0,255,192,145,222
+79,Pluck,079 Plectrum.instr,"mix:1,0.78,0.48,0.28,0.12",Plectrum with rhythmic timbre modulation,210,1,40,0,0,140,73,76,tri,130,On (restart),65535,0,0,0,120,255,110,25,0,255,185,135,215
+80,Pluck,080 Muted Guitar.instr,pulse:0.38,Dry muted guitar with fast filter decay,210,1,0,0,0,99,112,0,none,120,On (restart),65535,0,0,0,90,255,55,0,0,255,240,180,250
+81,Digital,081 PPG Glass.instr,"fm:3,1.8",PPG-like moving digital glass,210,1,55,0,40,180,28,94,dual,65,Off (free),0,0,40,88,150,225,249,151,0,178,138,113,145
+82,Digital,082 Wave Metal.instr,"mix:1,0.1,0.2,0.72,0.06,0.55,0.1,0.35",Metallic stepped spectrum,210,1,40,0,58,174,28,98,steps,87,Off (free),0,0,26,75,170,250,201,150,0,235,170,140,180
+83,Digital,083 Vector Edge.instr,sync:2.6,Vector-like edge with asymmetric sweep and glide,210,1,66,36,45,155,43,100,asym,93,On (restart),65535,0,48,105,150,255,190,160,0,235,145,120,170
+84,Digital,084 Phase Glass.instr,"fm:2,2.0",Strong phase-distortion glass texture,210,1,72,0,33,191,22,76,sin,48,Off (free),0,0,65,120,145,210,246,164,0,172,143,118,165
+85,Digital,085 Harmonic Stack.instr,"mix:1,0.12,0.70,0.08,0.55,0.06,0.4,0.03,0.24",Harmonic stack with delayed modulation,210,1,35,0,65,184,30,82,tri,118,On (restart),65535,37,22,54,180,255,220,185,0,245,170,135,180
+86,Digital,086 Bit Glass.instr,steps:9,Quantized stepped vibrato and cutoff,210,1,38,0,82,212,8,55,steps,145,On (restart),65535,0,0,0,160,255,215,185,0,245,175,140,180
+87,Digital,087 Phase Square.instr,sync:4.5,Switching digital phase lead,210,1,40,16,48,143,54,105,square,121,On (restart),65535,0,55,95,155,255,200,160,0,245,165,130,180
+88,Digital,088 Formant Vox.instr,"form:4,7,0.85",Formant voice with changing tone and amplitude,210,1,84,0,30,152,42,104,dual,46,Off (free),0,0,38,82,135,195,245,177,0,152,144,122,155
+89,Digital,089 Orbit Chime.instr,"fm:4,1.1",Orbital chime with slow shimmering motion,210,1,54,0,44,210,16,48,sin,71,Off (free),0,0,27,65,160,255,175,65,0,250,146,101,135
+90,Digital,090 Crisp Spectrum.instr,"mix:1,0.22,0.05,0.15,0.40,0.12,0.08,0.24,0.16",Crisp spectrum with irregular modulation,210,1,38,0,62,182,23,84,drift,102,Off (free),0,0,42,71,170,250,205,165,0,239,156,140,180
+91,Chip,091 SID Square.instr,pulse:0.50,Classic dry square reference,210,1,0,0,0,250,0,0,none,128,On (restart),65535,0,0,0,95,255,255,240,0,255,230,200,245
+92,Chip,092 SID Narrow.instr,pulse:0.10,Narrow chip lead with glide and vibrato,210,1,0,26,96,224,5,42,tri,170,On (restart),65535,16,0,0,115,255,250,235,0,255,225,200,245
+93,Chip,093 SID Saw.instr,saw:1.0,SID-like saw with active filter,210,1,0,0,40,163,57,72,sin,138,On (restart),65535,20,0,0,120,255,250,235,0,255,225,200,245
+94,Chip,094 NES Triangle.instr,tri:1.0,Dry NES-like triangle reference,210,1,0,0,0,250,0,0,none,128,On (restart),65535,0,0,0,55,255,250,235,0,255,225,200,245
+95,Chip,095 Gameboy Steps.instr,steps:7,Game-style stepped pitch movement,210,1,22,0,110,228,5,36,steps,108,On (restart),65535,0,0,0,130,255,245,225,0,255,220,195,240
+96,Chip,096 Arcade Octave.instr,"mix:1,0.85,0.12,0.22",Two-level pitch and amplitude modulation,210,1,34,0,164,212,9,54,square,190,On (restart),65535,0,0,0,155,255,245,225,0,255,220,195,240
+97,Chip,097 Pulse Strobe.instr,pulse:0.22,Hard strobing amplitude and cutoff,161,1,190,0,0,177,20,100,square,230,On (restart),65535,0,0,0,110,255,245,215,0,255,230,200,246
+98,Chip,098 Retro Vibrato.instr,pulse:0.36,Fast retro vibrato with short glide,210,1,10,18,135,233,0,30,tri,205,On (restart),65535,0,0,0,100,255,240,220,0,255,215,190,235
+99,Chip,099 8bit Reed.instr,steps:5,Rough chip reed with asymmetrical motion,210,1,50,0,80,189,17,72,asym,157,On (restart),65535,24,0,0,125,255,240,220,0,255,215,190,235
+100,Chip,100 Tiny Fanfare.instr,"mix:1,0.45,0.18,0.35,0.20",One-shot stepped fanfare accent,210,1,36,0,178,206,16,48,steps,220,Once,1,0,0,0,145,255,185,120,0,255,210,170,234
+101,Bell,101 Crystal Bell.instr,"fm:3,1.4",Crystal bell with gentle beating,210,1,42,0,14,219,12,38,sin,45,Off (free),0,0,20,40,125,255,105,0,0,255,105,71,91
+102,Bell,102 Temple Bell.instr,"mix:1,0.10,0.04,0.6,0.08,0.36,0.05,0.16",Temple bell with evolving tail,210,1,66,0,24,187,29,70,dual,28,Off (free),0,0,24,80,145,255,118,0,0,255,94,64,80
+103,Bell,103 Glock Bright.instr,"mix:1,0.02,0.10,0.04,0.70,0.05,0.27",Glockenspiel attack accent,210,1,0,0,18,237,10,12,snap,240,Once,1,0,0,0,155,255,90,0,0,255,153,90,119
+104,Bell,104 Soft Celeste.instr,"mix:1,0.07,0.3,0.02,0.20",Celeste with soft tremolo,210,1,65,0,14,209,18,44,sin,67,Off (free),0,0,0,0,80,255,128,18,0,255,116,87,115
+105,Bell,105 Vibe Tremolo.instr,"mix:1,0.04,0.06,0.35",Vibraphone-style deep motor tremolo,178,1,156,0,0,213,12,30,sin,132,Off (free),0,0,0,0,105,255,125,45,0,255,120,90,100
+106,Bell,106 DX Style Bell.instr,"fm:5,1.2",Digital bell with slight descending transient,210,1,10,0,54,225,18,20,fall,186,Once,1,0,0,0,170,255,106,0,0,255,110,73,100
+107,Bell,107 Music Box.instr,"mix:1,0.12,0.14,0.07,0.32,0.05",Music box with gentle mechanical instability,210,1,33,0,24,213,20,38,tri,82,On (restart),65535,26,0,0,95,255,85,15,0,255,160,100,155
+108,Bell,108 Orbit Gong.instr,"fm:4,2.0",Gong with irregular moving partials,205,1,100,0,58,163,48,74,drift,18,Off (free),0,0,28,105,180,255,155,12,0,223,85,55,78
+109,Bell,109 Digital Bowl.instr,"mix:1,0.06,0.08,0.28,0.01,0.13,0.02,0.20",Digital singing bowl shimmer,210,1,58,0,32,191,26,70,dual,38,Off (free),0,0,36,78,155,255,148,20,0,250,93,60,82
+110,Bell,110 Tiny Triangle.instr,"mix:1,0,0.08,0,0.06,0,0.04",Dry triangle bell reference,210,1,0,0,0,245,0,0,none,100,On (restart),65535,0,0,0,65,255,75,0,0,255,179,116,166
+111,FX,111 Robot Formant.instr,"form:5,9,0.9",Robot with strong switching vowel and amplitude,199,1,112,0,132,133,40,136,square,140,On (restart),65535,0,40,75,145,255,215,190,0,210,150,125,160
+112,FX,112 Space Sweep.instr,saw:0.85,One-shot space sweep with phase animation,210,1,88,45,110,112,61,132,arch,51,Once,1,0,48,100,120,165,250,170,0,75,93,94,76
+113,FX,113 Laser Fall.instr,sync:3.2,Descending laser pitch sweep,210,1,0,0,240,176,40,64,fall,185,Once,1,0,0,0,165,255,105,0,0,255,193,150,222
+114,FX,114 Alien Radio.instr,"fm:4,2.2",Alien radio with irregular stepped pitch,203,1,105,0,192,136,35,128,steps,151,Off (free),0,0,52,95,180,240,180,120,0,192,145,120,166
+115,FX,115 Wind Texture.instr,noise:12,Wind texture with deep moving filter,190,1,132,0,30,109,55,155,drift,34,Off (free),0,0,24,64,80,130,245,180,0,68,86,101,68
+116,FX,116 Metal Pulse.instr,"mix:1,0.04,0.1,0.8,0.07,0.45,0.08,0.33",Metallic rhythmic gate and phase,176,1,160,0,115,141,45,105,square,199,On (restart),65535,0,60,112,165,255,200,140,0,240,150,115,165
+117,FX,117 Arcade Blip.instr,pulse:0.20,Fast rising arcade chirp,210,1,55,0,200,221,9,32,rise,237,Once,1,0,0,0,110,255,75,0,0,255,232,178,248
+118,FX,118 Cosmic Wobble.instr,"fm:2,1.9",Cosmic wobble with heavy modulation and glide,199,1,112,88,180,145,30,130,asym,84,Off (free),0,0,38,96,150,255,215,180,0,125,105,100,100
+119,FX,119 Noise Tick.instr,noise:24,Short noisy transient modulation,210,1,80,0,80,196,41,32,snap,246,Once,1,0,0,0,95,255,48,0,0,255,247,194,255
+120,FX,120 Phase Machine.instr,pulse:0.35,Deep phase distortion and multimodulation,207,1,95,36,72,134,46,128,dual,105,Off (free),0,0,92,145,175,220,245,170,0,175,145,133,160

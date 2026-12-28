@@ -1,0 +1,4 @@
+SONIX TEST11A - MIDI polling before/after GUI wake (experimental)
+Base: TEST10D validated by user.
+Sonix.code: original MIDI poll at 0380 retained. After Exec Wait, at 03B6, call the same poll before reading Intuition messages. Epilogue at 70FA branches to appended code at 9E2A, restoring all original registers and reloading A2 from global 3FCC, replacing the displaced MOVEA. Only main event-loop calls use this routine. No interrupt-level MIDI processing introduced.
+Local keyboard note release on MENUVERIFY is unchanged; instrument loads and blocking GUI operations can still interrupt polling. No claims of hard real-time isolation. No MIDI parser, serial flags, ARP, instrument or priority changes. ADF uses the same allocated blocks as 10D. Test on emulator and real hardware with ARP off/on, menu held open, and settings open. Keep TEST10D backup. Static binary and disk checks only.

@@ -1,0 +1,141 @@
+MIDI Program Change CH1 (wire value) | Keypad index | Instrument
+  0 |   1 | 001 Acid Saw
+  1 |   2 | 002 Sub Triangle
+  2 |   3 | 003 Rubber Pulse
+  3 |   4 | 004 Mini Round
+  4 |   5 | 005 Solid Square
+  5 |   6 | 006 Digital Thud
+  6 |   7 | 007 Velvet Low
+  7 |   8 | 008 Electro Snap
+  8 |   9 | 009 FM Style Bass
+  9 |  10 | 010 Reed Bottom
+ 10 |  11 | 011 Pro Saw
+ 11 |  12 | 012 Arcade Pulse
+ 12 |  13 | 013 Soft Sine
+ 13 |  14 | 014 Laser Reed
+ 14 |  15 | 015 Narrow Razor
+ 15 |  16 | 016 Digi Sync
+ 16 |  17 | 017 Wide Saw Solo
+ 17 |  18 | 018 Chiptune Hero
+ 18 |  19 | 019 Hollow Solo
+ 19 |  20 | 020 Glass Solo
+ 20 |  21 | 021 Juno Mist
+ 21 |  22 | 022 Soft Horizon
+ 22 |  23 | 023 Glass Cloud
+ 23 |  24 | 024 Analog Drift
+ 24 |  25 | 025 Night Choir
+ 25 |  26 | 026 Ice Planet
+ 26 |  27 | 027 Tape Warmth
+ 27 |  28 | 028 Dark Orbit
+ 28 |  29 | 029 Silk Sweep
+ 29 |  30 | 030 Air Organ
+ 30 |  31 | 031 Reed Piano
+ 31 |  32 | 032 Tine Electric
+ 32 |  33 | 033 Mellow EP
+ 33 |  34 | 034 Clav Snap
+ 34 |  35 | 035 Toy Piano
+ 35 |  36 | 036 Digital Keys
+ 36 |  37 | 037 Harpsi Edge
+ 37 |  38 | 038 Dyno Bell EP
+ 38 |  39 | 039 Wood Keys
+ 39 |  40 | 040 Funky Keys
+ 40 |  41 | 041 Drawbar Jazz
+ 41 |  42 | 042 Tonewheel Full
+ 42 |  43 | 043 Chapel Pipes
+ 43 |  44 | 044 Combo Vox
+ 44 |  45 | 045 Farisa Style
+ 45 |  46 | 046 Reed Chapel
+ 46 |  47 | 047 Flute Stops
+ 47 |  48 | 048 Perc Drawbar
+ 48 |  49 | 049 Rotary Slow
+ 49 |  50 | 050 Digital Chapel
+ 50 |  51 | 051 Solina Style
+ 51 |  52 | 052 Warm Ensemble
+ 52 |  53 | 053 Viola Bow
+ 53 |  54 | 054 Cello Bow
+ 54 |  55 | 055 Digital Strings
+ 55 |  56 | 056 Slow Cinema
+ 56 |  57 | 057 High Bow
+ 57 |  58 | 058 Pulse Ensemble
+ 58 |  59 | 059 Mellow Tape
+ 59 |  60 | 060 Chamber Soft
+ 60 |  61 | 061 Prophet Brass
+ 61 |  62 | 062 Analog Horn
+ 62 |  63 | 063 Sharp Trumpet
+ 63 |  64 | 064 Soft French
+ 64 |  65 | 065 Synth Stab
+ 65 |  66 | 066 Low Trombone
+ 66 |  67 | 067 Power Poly
+ 67 |  68 | 068 Reed Section
+ 68 |  69 | 069 Digital Horn
+ 69 |  70 | 070 Muted Brass
+ 70 |  71 | 071 SID Pluck
+ 71 |  72 | 072 Nylon Pick
+ 72 |  73 | 073 Bright Pizz
+ 73 |  74 | 074 Koto Wire
+ 74 |  75 | 075 Steel Pick
+ 75 |  76 | 076 Soft Harp
+ 76 |  77 | 077 Rubber Mallet
+ 77 |  78 | 078 FM Marimba
+ 78 |  79 | 079 Plectrum
+ 79 |  80 | 080 Muted Guitar
+ 80 |  81 | 081 PPG Glass
+ 81 |  82 | 082 Wave Metal
+ 82 |  83 | 083 Vector Edge
+ 83 |  84 | 084 Phase Glass
+ 84 |  85 | 085 Harmonic Stack
+ 85 |  86 | 086 Bit Glass
+ 86 |  87 | 087 Phase Square
+ 87 |  88 | 088 Formant Vox
+ 88 |  89 | 089 Orbit Chime
+ 89 |  90 | 090 Crisp Spectrum
+ 90 |  91 | 091 SID Square
+ 91 |  92 | 092 SID Narrow
+ 92 |  93 | 093 SID Saw
+ 93 |  94 | 094 NES Triangle
+ 94 |  95 | 095 Gameboy Steps
+ 95 |  96 | 096 Arcade Octave
+ 96 |  97 | 097 Pulse Strobe
+ 97 |  98 | 098 Retro Vibrato
+ 98 |  99 | 099 8bit Reed
+ 99 | 100 | 1
+100 | 101 | 100 Tiny Fanfare
+101 | 102 | 101 Crystal Bell
+102 | 103 | 102 Temple Bell
+103 | 104 | 103 Glock Bright
+104 | 105 | 104 Soft Celeste
+105 | 106 | 105 Vibe Tremolo
+106 | 107 | 106 DX Style Bell
+107 | 108 | 107 Music Box
+108 | 109 | 108 Orbit Gong
+109 | 110 | 109 Digital Bowl
+110 | 111 | 110 Tiny Triangle
+111 | 112 | 111 Robot Formant
+112 | 113 | 112 Space Sweep
+113 | 114 | 113 Laser Fall
+114 | 115 | 114 Alien Radio
+115 | 116 | 115 Wind Texture
+116 | 117 | 116 Metal Pulse
+117 | 118 | 117 Arcade Blip
+118 | 119 | 118 Cosmic Wobble
+119 | 120 | 119 Noise Tick
+120 | 121 | 120 Phase Machine
+121 | 122 | 2
+122 | 123 | Cymbal
+123 | 124 | Default
+124 | 125 | ElectricPiano2
+125 | 126 | HighHat
+126 | 127 | JayGuitar+
+127 | 128 | JaySongSynth
+ -- | 129 | MIDIPatch
+ -- | 130 | Martians!!!
+ -- | 131 | RideCymbal
+ -- | 132 | Snaredrum
+ -- | 133 | Synthbass1
+ -- | 134 | TomDrum
+ -- | 135 | bassdrum
+ -- | 136 | diamond
+ -- | 137 | pitchbender
+ -- | 138 | saxophone
+ -- | 139 | starsynth
+ -- | 140 | synth1

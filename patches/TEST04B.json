@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "version": "TEST04B",
+  "source_archive": "Aegis_Sonix_v2.0_TEST04B_CH1_PLUS24.adf",
+  "bank": "none",
+  "files": {
+    "Miscellaneous/Sonix.code": {
+      "base_size": 34664,
+      "base_sha256": "94b7971c06727166151aad864d403a10e780fcc0a95e1ccf10fda572b59a951f",
+      "target_size": 34664,
+      "target_sha256": "94b7971c06727166151aad864d403a10e780fcc0a95e1ccf10fda572b59a951f",
+      "writes": []
+    },
+    "Miscellaneous/Keyboard": {
+      "base_size": 1532,
+      "base_sha256": "a937c76a985adedc52c95f959cd5dae041bc409afe5eb3427c78a0075734cf79",
+      "target_size": 1532,
+      "target_sha256": "8c45b30374186077f2bccad31b40dde87808e48742e50741ebfb7e9ca9a43163",
+      "writes": [
+        [
+          1206,
+          "18"
+        ],
+        [
+          1208,
+          "0204000f67"
+        ],
+        [
+          1214,
+          "74ff"
+        ],
+        [
+          1241,
+          "34"
+        ],
+        [
+          1262,
+          "707f3200e64934000242000705b3100467"
+        ],
+        [
+          1280,
+          "4ebafcce53400c"
+        ],
+        [
+          1288,
+          "00086ce460680605"
+        ],
+        [
+          1297,
+          "18"
+        ]
+      ]
+    },
+    "Miscellaneous/MIDI.kybd": {
+      "base_size": 1532,
+      "base_sha256": "a937c76a985adedc52c95f959cd5dae041bc409afe5eb3427c78a0075734cf79",
+      "target_size": 1532,
+      "target_sha256": "8c45b30374186077f2bccad31b40dde87808e48742e50741ebfb7e9ca9a43163",
+      "writes": [
+        [
+          1206,
+          "18"
+        ],
+        [
+          1208,
+          "0204000f67"
+        ],
+        [
+          1214,
+          "74ff"
+        ],
+        [
+          1241,
+          "34"
+        ],
+        [
+          1262,
+          "707f3200e64934000242000705b3100467"
+        ],
+        [
+          1280,
+          "4ebafcce53400c"
+        ],
+        [
+          1288,
+          "00086ce460680605"
+        ],
+        [
+          1297,
+          "18"
+        ]
+      ]
+    }
+  }
+}

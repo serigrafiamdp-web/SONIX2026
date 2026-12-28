@@ -1,0 +1,2 @@
+TEST08B - Keep active screen on instrument selection
+Based on TEST08A. The selector identifies the active Keyboard/Instrument event loop using the saved caller return address instead of a global word. Keyboard stays on Keyboard; Instruments returns to its native redraw entry (0x71B4), as used by the original Load menu. Both keypad and CH1 Program Change use the same selector. Only Sonix.code offsets 0x8820..0x8829 changed, no file size changes. MIDI drivers and all patches unchanged. Runtime test pending.

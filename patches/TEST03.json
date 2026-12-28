@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "version": "TEST03",
+  "source_archive": "Sonix_2.0_TEST03_CH1_PLUS24.zip",
+  "bank": "none",
+  "files": {
+    "Miscellaneous/Sonix.code": {
+      "base_size": 34664,
+      "base_sha256": "94b7971c06727166151aad864d403a10e780fcc0a95e1ccf10fda572b59a951f",
+      "target_size": 34664,
+      "target_sha256": "94b7971c06727166151aad864d403a10e780fcc0a95e1ccf10fda572b59a951f",
+      "writes": []
+    },
+    "Miscellaneous/Keyboard": {
+      "base_size": 1532,
+      "base_sha256": "a937c76a985adedc52c95f959cd5dae041bc409afe5eb3427c78a0075734cf79",
+      "target_size": 1552,
+      "target_sha256": "120da770e75a1f6bb779918b5264f2318f95a848a872776434bf2530f291f427",
+      "writes": [
+        [
+          1206,
+          "18"
+        ],
+        [
+          1208,
+          "0204000f67"
+        ],
+        [
+          1214,
+          "74ff"
+        ],
+        [
+          1298,
+          "6000"
+        ],
+        [
+          1301,
+          "e8"
+        ],
+        [
+          1532,
+          "0c0500686400ff74060500180c0400906000ff08"
+        ]
+      ]
+    },
+    "Miscellaneous/MIDI.kybd": {
+      "base_size": 1532,
+      "base_sha256": "a937c76a985adedc52c95f959cd5dae041bc409afe5eb3427c78a0075734cf79",
+      "target_size": 1552,
+      "target_sha256": "120da770e75a1f6bb779918b5264f2318f95a848a872776434bf2530f291f427",
+      "writes": [
+        [
+          1206,
+          "18"
+        ],
+        [
+          1208,
+          "0204000f67"
+        ],
+        [
+          1214,
+          "74ff"
+        ],
+        [
+          1298,
+          "6000"
+        ],
+        [
+          1301,
+          "e8"
+        ],
+        [
+          1532,
+          "0c0500686400ff74060500180c0400906000ff08"
+        ]
+      ]
+    }
+  }
+}
